@@ -1,4 +1,8 @@
-# blueprint-app
+<p align="center">
+  <a href="https://raskell.io/articles/a-blueprint-for-the-static-web/">
+    <img src=".github/assets/banner.png" alt="blueprint-app, an app template: A web app that works offline." width="100%">
+  </a>
+</p>
 
 A web app that ships as static files and works offline: SvelteKit prerenders it, Cloudflare Pages serves it, a
 service worker caches it, and its CPU-heavy logic is a Rust core compiled to WebAssembly, running in a Web Worker.
